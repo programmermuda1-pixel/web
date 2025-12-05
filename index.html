@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kohiya Coffee & Space — Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <meta name="description" content="Kohiya Coffee & Space — specialty coffee, tempat hangout & kerja. Lihat menu, lokasi, dan hubungi kami.">
+  <style>
+    :root{
+      --bg:#0b1220; --card:#0f1724; --muted:#9aa6b3; --accent:#ffb703; --glass:rgba(255,255,255,0.03);
+      --max-width:1150px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#e7eef8;background:linear-gradient(180deg,#07101a 0%, #08131a 100%);}
+    .wrap{max-width:var(--max-width);margin:0 auto;padding:28px}
+    /* HEADER */
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:6px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:62px;height:62px;border-radius:12px;background:linear-gradient(135deg,#1f2937,#0ea5a0);display:flex;align-items:center;justify-content:center;font-weight:800;color:#071225;font-size:22px}
+    nav{display:flex;gap:14px}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    nav a:hover{color:var(--accent)}
+    .cta-top{display:flex;gap:10px;align-items:center}
+    .btn{background:var(--accent);color:#061219;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:9px 12px;border-radius:10px;color:var(--muted);text-decoration:none}
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:18px}
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:28px;border-radius:14px;box-shadow:0 12px 40px rgba(2,6,23,0.6)}
+    h1{font-size:34px;margin:0;color:var(--accent)}
+    .lead{color:var(--muted);margin-top:10px}
+    .hero-img{width:100%;height:320px;object-fit:cover;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,0.6)}
+    .meta{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+    .pill{background:var(--glass);padding:8px 12px;border-radius:999px;color:var(--muted);font-weight:600}
+    /* SECTIONS */
+    section{margin-top:36px}
+    .section-title{display:flex;align-items:end;gap:12px}
+    .section-title h2{margin:0;color:var(--accent)}
+    .section-sub{color:var(--muted);margin-top:6px}
+    /* MENU GRID */
+    .menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+    .menu-card{background:linear-gradient(180deg,rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:12px}
+    .menu-item{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px dashed rgba(255,255,255,0.03)}
+    .menu-item:last-child{border-bottom:0}
+    .price{font-weight:700}
+    /* GALLERY */
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+    .gallery img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+    /* MAP & CONTACT */
+    .map-wrap{border-radius:12px;overflow:hidden;margin-top:12px;box-shadow:0 8px 30px rgba(0,0,0,0.6)}
+    iframe{width:100%;height:340px;border:0;display:block}
+    .contact-row{display:flex;gap:18px;align-items:center;margin-top:12px;flex-wrap:wrap}
+    .contact-card{background:var(--card);padding:12px;border-radius:10px;min-width:220px}
+    .wa-btn{display:inline-flex;gap:10px;align-items:center;background:#25D366;color:#042017;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    footer{margin-top:36px;padding:18px 0;color:var(--muted);text-align:center}
+    /* responsive */
+    @media(max-width:1000px){.hero{grid-template-columns:1fr} .menu-grid{grid-template-columns:repeat(2,1fr)} .gallery{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:640px){.menu-grid{grid-template-columns:1fr} .gallery{grid-template-columns:1fr} nav{display:none}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Header -->
+    <header>
+      <div class="brand">
+        <div class="logo">K</div>
+        <div>
+          <div style="font-weight:800">Kohiya Coffee & Space</div>
+          <div style="font-size:13px;color:var(--muted)">Specialty Coffee • Ruang Hangout & Kerja</div>
+        </div>
+      </div>
+      <div class="cta-top">
+        <nav>
+          <a href="#about">Tentang</a>
+          <a href="#menu">Menu</a>
+          <a href="#lokasi">Lokasi</a>
+          <a href="#kontak">Kontak</a>
+        </nav>
+        <a class="btn" href="#kontak">Hubungi</a>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <div class="hero">
+      <div class="hero-card">
+        <h1>Kohiya — Ngopi Tenang, Suasana Nyaman</h1>
+        <p class="lead">Kopi spesial, suasana hangout & co-working. WiFi cepat, colokan di tiap meja, dan playlist chill untuk menemani kerja atau ngobrol santai.</p>
+
+        <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn" href="#menu">Lihat Menu</a>
+          <!-- WhatsApp quick link; ganti nomor WA di akhir -->
+          <a class="wa-btn" href="https://wa.me/6281234567890?text=Saya%20ingin%20memesan%20di%20Kohiya" target="_blank">Chat WA</a>
+          <a class="btn-ghost" href="#lokasi">Lihat Lokasi</a>
+        </div>
+
+        <div class="meta">
+          <div class="pill">Jam: 07:00 — 22:00</div>
+          <div class="pill">Kategori: Coffee Shop • Coworking</div>
+          <div class="pill">Fasilitas: WiFi, Colokan, Outdoor Seating</div>
+        </div>
+      </div>
+
+      <!-- Image + map shortcut -->
+      <div>
+        <img class="hero-img" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=60" alt="Suasana Kohiya">
+        <div style="display:flex;gap:10px;margin-top:12px">
+          <a class="btn" href="#lokasi">Buka di Maps</a>
+          <a class="btn-ghost" href="#kontak">Booking / Info</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section id="about">
+      <div class="section-title"><h2>Tentang Kami</h2></div>
+      <p class="section-sub">Kohiya Coffee & Space adalah tempat favorit untuk menikmati kopi dan bekerja nyaman. Kami menyajikan biji pilihan dan menu yang dibuat dengan cermat.</p>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu">
+      <div class="section-title"><h2>Menu & Harga</h2></div>
+      <p class="section-sub">Daftar menu populer. (Ganti atau tambahkan sesuai menu asli Anda.)</p>
+
+      <div class="menu-grid">
+        <div class="menu-card">
+          <h3 style="margin-top:0;color:var(--accent)">Kopi</h3>
+          <div class="menu-item"><span>Espresso</span><span class="price">Rp 25.000</span></div>
+          <div class="menu-item"><span>Americano</span><span class="price">Rp 28.000</span></div>
+          <div class="menu-item"><span>Latte</span><span class="price">Rp 35.000</span></div>
+          <div class="menu-item"><span>Cappuccino</span><span class="price">Rp 35.000</span></div>
+          <div class="menu-item"><span>Cold Brew</span><span class="price">Rp 30.000</span></div>
+        </div>
+
+        <div class="menu-card">
+          <h3 style="margin-top:0;color:var(--accent)">Non-Coffee</h3>
+          <div class="menu-item"><span>Matcha Latte</span><span class="price">Rp 38.000</span></div>
+          <div class="menu-item"><span>Chocolate</span><span class="price">Rp 32.000</span></div>
+          <div class="menu-item"><span>Teh Tarik</span><span class="price">Rp 22.000</span></div>
+          <div class="menu-item"><span>Juice</span><span class="price">Rp 25.000</span></div>
+        </div>
+
+        <div class="menu-card">
+          <h3 style="margin-top:0;color:var(--accent)">Makanan</h3>
+          <div class="menu-item"><span>Croissant</span><span class="price">Rp 20.000</span></div>
+          <div class="menu-item"><span>Banana Bread</span><span class="price">Rp 28.000</span></div>
+          <div class="menu-item"><span>Sandwich</span><span class="price">Rp 40.000</span></div>
+          <div class="menu-item"><span>Salad</span><span class="price">Rp 45.000</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="galeri">
+      <div class="section-title"><h2>Galeri</h2></div>
+      <p class="section-sub">Foto suasana & menu (placeholder). Ganti dengan foto asli kafe Anda untuk hasil terbaik.</p>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60" alt="galeri 1">
+        <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=800&q=60" alt="galeri 2">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=60" alt="galeri 3">
+      </div>
+    </section>
+
+    <!-- LOCATION -->
+    <section id="lokasi">
+      <div class="section-title"><h2>Lokasi & Peta</h2></div>
+      <p class="section-sub">Klik peta untuk membuka Google Maps (link yang Anda kirim).</p>
+      <div class="map-wrap">
+        <!-- Koordinat diambil dari link Maps Anda -->
+        <iframe src="https://www.google.com/maps?q=-6.2767727,106.5282618&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="kontak">
+      <div class="section-title"><h2>Kontak</h2></div>
+      <p class="section-sub">Hubungi kami untuk info, pemesanan, atau booking meja.</p>
+
+      <div class="contact-row">
+        <div class="contact-card">
+          <div style="font-weight:700">WhatsApp</div>
+          <div style="color:var(--muted);margin-top:6px">Klik untuk chat langsung</div>
+          <!-- GANTI nomor WA: gunakan format internasional tanpa + (contoh: 62812...) -->
+          <div style="margin-top:10px"><a class="wa-btn" href="https://wa.me/6281234567890?text=Halo%20Kohiya%20saya%20ingin%20memesan" target="_blank">Chat via WhatsApp</a></div>
+        </div>
+
+        <div class="contact-card">
+          <div style="font-weight:700">Jam Buka</div>
+          <div style="color:var(--muted);margin-top:6px">Senin — Minggu • 07:00 — 22:00</div>
+        </div>
+
+        <div class="contact-card">
+          <div style="font-weight:700">Sosial Media</div>
+          <div style="color:var(--muted);margin-top:6px">@kohiya_coffee</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Kohiya Coffee & Space • Alamat: (lihat peta). Dibuat dengan ❤️
+    </footer>
+  </div>
+
+  <script>
+    // set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // optional: smooth scroll for anchors
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const id=a.getAttribute('href').slice(1);
+        const el=document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+      })
+    });
+  </script>
+</body>
+</html>
